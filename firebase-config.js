@@ -1,10 +1,19 @@
-// Firebase Console > Project settings > Your apps > Web app > SDK setup and configuration
-// Replace the placeholder values with your own Firebase web app config.
-export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_MESSAGING_SENDER_ID",
-  appId: "PASTE_APP_ID"
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { getFirestore } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyD3Oj3_tPfBHycrtOdcUf5qTUnBJN75iSU",
+  authDomain: "anees-poultry-wala.firebaseapp.com",
+  projectId: "anees-poultry-wala",
+  storageBucket: "anees-poultry-wala.firebasestorage.app",
+  messagingSenderId: "931905278237",
+  appId: "1:931905278237:web:5f02a7adaa312c6f9111f4",
+  measurementId: "G-Q1659GNHTN"
 };
+
+const app = initializeApp(firebaseConfig);
+
+export const auth = getAuth(app);
+export const db = getFirestore(app);
